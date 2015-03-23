@@ -1,6 +1,6 @@
 ## Strategic Game Server 1.0 (pre-Kaasworks)
---------------------------
 ### Basic Information
+--------------------------
 ```
 Bestandsnaam:                          Omschrijving:
 gamemodules                            Map met GameModule JAR-bestanden.
