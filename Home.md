@@ -5,7 +5,7 @@ Look below for the relevant links:
 ### Kaasworks Documentation
 
 > Coming soon!
-> - David
+> \- David
 
 ### Pre-Kaasworks Documentation
 
