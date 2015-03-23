@@ -1,4 +1,3 @@
-## Strategic Game Server 1.0 (pre-Kaasworks)
 ### Basic Information
 --------------------------
 ```
