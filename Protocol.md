@@ -1,5 +1,3 @@
-Strategic Game Server - Protocol Documentatie
-=======================================
 Commando's in detail
 ---------------------------------------
 ```
