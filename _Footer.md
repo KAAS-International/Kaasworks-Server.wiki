@@ -1,2 +1,1 @@
-K.A.A.S. International Wiki - Kaasworks Server
-[Website](www.kaasintl.com)
+[K.A.A.S. International](www.kaasintl.com) Wiki - Kaasworks Server
